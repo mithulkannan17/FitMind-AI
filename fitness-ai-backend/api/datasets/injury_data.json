@@ -1,0 +1,78 @@
+[
+    {
+        "injury_name": "Rotator Cuff Strain",
+        "affected_part": "Shoulder",
+        "symptoms": [
+            "sharp pain on movement",
+            "limited range of motion",
+            "dull ache at rest",
+            "weakness"
+        ],
+        "first_aid": "Rest the shoulder. Apply ice for 15-20 minutes several times a day. Avoid overhead activities. Consult a doctor if pain persists.",
+        "treatment_type": "professional_consultation"
+    },
+    {
+        "injury_name": "Possible Ligament Sprain (ACL)",
+        "affected_part": "Knee",
+        "symptoms": [
+            "popping sound",
+            "instability",
+            "severe swelling"
+        ],
+        "first_aid": "Stop the activity immediately. Apply the R.I.C.E. method (Rest, Ice, Compression, Elevation). Seek medical evaluation for an accurate diagnosis.",
+        "treatment_type": "professional_consultation"
+    },
+    {
+        "injury_name": "Patellar Tendinitis (Jumper's Knee)",
+        "affected_part": "Knee",
+        "symptoms": [
+            "dull ache",
+            "pain below kneecap",
+            "stiffness"
+        ],
+        "first_aid": "Reduce high-impact activities. Apply ice after exercise. Stretch your quadriceps and hamstrings. Consider a knee strap for support.",
+        "treatment_type": "basic_first_aid"
+    },
+    {
+        "injury_name": "Ankle Sprain",
+        "affected_part": "Ankle",
+        "symptoms": [
+            "swelling",
+            "bruising",
+            "difficulty bearing weight"
+        ],
+        "first_aid": "Follow the R.I.C.E. protocol (Rest, Ice, Compression, Elevation). Use crutches if you cannot bear weight. See a doctor to rule out a fracture.",
+        "treatment_type": "basic_first_aid"
+    },
+    {
+        "injury_name": "Tennis Elbow",
+        "affected_part": "Elbow",
+        "symptoms": [
+            "pain on outside of elbow",
+            "weak grip"
+        ],
+        "first_aid": "Rest, ice, and use an elbow strap. Consult a physiotherapist if persistent.",
+        "treatment_type": "basic_first_aid"
+    },
+    {
+        "injury_name": "Carpal Tunnel Syndrome",
+        "affected_part": "Wrist",
+        "symptoms": [
+            "numbness or tingling",
+            "weak grip"
+        ],
+        "first_aid": "Avoid repetitive wrist motions. Use a wrist splint at night. Gentle stretching can provide relief. Consult a doctor for diagnosis.",
+        "treatment_type": "professional_consultation"
+    },
+    {
+        "injury_name": "Lower Back Strain",
+        "affected_part": "Lower Back",
+        "symptoms": [
+            "dull ache",
+            "stiffness",
+            "muscle spasms"
+        ],
+        "first_aid": "Apply ice for the first 48 hours, then switch to heat. Engage in gentle stretching and avoid heavy lifting. Over-the-counter pain relievers can help.",
+        "treatment_type": "basic_first_aid"
+    }
+]

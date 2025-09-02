@@ -1,0 +1,893 @@
+[
+    {
+        "food_name": "Grilled Chicken Breast",
+        "type": "non-veg",
+        "calories": 165,
+        "protein": 31,
+        "carbs": 0,
+        "fat": 3.6,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Baked Salmon",
+        "type": "non-veg",
+        "calories": 206,
+        "protein": 22,
+        "carbs": 0,
+        "fat": 13,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Quinoa",
+        "type": "veg",
+        "calories": 120,
+        "protein": 4.1,
+        "carbs": 21,
+        "fat": 1.9,
+        "serving_size": "1 cup cooked"
+    },
+    {
+        "food_name": "Lentil Soup",
+        "type": "veg",
+        "calories": 180,
+        "protein": 12,
+        "carbs": 30,
+        "fat": 1.5,
+        "serving_size": "1 cup"
+    },
+    {
+        "food_name": "Tofu (Firm)",
+        "type": "veg",
+        "calories": 145,
+        "protein": 16,
+        "carbs": 2.3,
+        "fat": 9,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Greek Yogurt (0% Fat)",
+        "type": "veg",
+        "calories": 59,
+        "protein": 10,
+        "carbs": 3.6,
+        "fat": 0.4,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Scrambled Eggs",
+        "type": "non-veg",
+        "calories": 149,
+        "protein": 13,
+        "carbs": 1.5,
+        "fat": 10,
+        "serving_size": "2 large eggs"
+    },
+    {
+        "food_name": "Brown Rice",
+        "type": "veg",
+        "calories": 112,
+        "protein": 2.6,
+        "carbs": 23,
+        "fat": 0.9,
+        "serving_size": "1 cup cooked"
+    },
+    {
+        "food_name": "Lean Ground Turkey (93/7)",
+        "type": "non-veg",
+        "calories": 176,
+        "protein": 21,
+        "carbs": 0,
+        "fat": 10,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Oatmeal",
+        "type": "veg",
+        "calories": 150,
+        "protein": 5,
+        "carbs": 27,
+        "fat": 2.5,
+        "serving_size": "1 cup cooked"
+    },
+    {
+        "food_name": "Cottage Cheese (Low Fat)",
+        "type": "veg",
+        "calories": 81,
+        "protein": 14,
+        "carbs": 3,
+        "fat": 1,
+        "serving_size": "1/2 cup"
+    },
+    {
+        "food_name": "Tuna (in water)",
+        "type": "non-veg",
+        "calories": 100,
+        "protein": 23,
+        "carbs": 0,
+        "fat": 1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Broccoli",
+        "type": "veg",
+        "calories": 34,
+        "protein": 2.8,
+        "carbs": 7,
+        "fat": 0.4,
+        "serving_size": "1 cup"
+    },
+    {
+        "food_name": "Spinach",
+        "type": "veg",
+        "calories": 23,
+        "protein": 2.9,
+        "carbs": 3.6,
+        "fat": 0.4,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Sweet Potato",
+        "type": "veg",
+        "calories": 86,
+        "protein": 1.6,
+        "carbs": 20,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Avocado",
+        "type": "veg",
+        "calories": 160,
+        "protein": 2,
+        "carbs": 9,
+        "fat": 15,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Almonds",
+        "type": "veg",
+        "calories": 579,
+        "protein": 21,
+        "carbs": 22,
+        "fat": 49,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Walnuts",
+        "type": "veg",
+        "calories": 654,
+        "protein": 15,
+        "carbs": 14,
+        "fat": 65,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Blueberries",
+        "type": "veg",
+        "calories": 57,
+        "protein": 0.7,
+        "carbs": 14,
+        "fat": 0.3,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Banana",
+        "type": "veg",
+        "calories": 89,
+        "protein": 1.1,
+        "carbs": 23,
+        "fat": 0.3,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Apple",
+        "type": "veg",
+        "calories": 52,
+        "protein": 0.3,
+        "carbs": 14,
+        "fat": 0.2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Shrimp (Cooked)",
+        "type": "non-veg",
+        "calories": 99,
+        "protein": 24,
+        "carbs": 0.2,
+        "fat": 0.3,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Chickpeas (Garbanzo Beans)",
+        "type": "veg",
+        "calories": 139,
+        "protein": 7,
+        "carbs": 22,
+        "fat": 2.1,
+        "serving_size": "1 cup cooked"
+    },
+    {
+        "food_name": "Black Beans",
+        "type": "veg",
+        "calories": 132,
+        "protein": 8.9,
+        "carbs": 24,
+        "fat": 0.5,
+        "serving_size": "1 cup cooked"
+    },
+    {
+        "food_name": "Edamame (shelled)",
+        "type": "veg",
+        "calories": 121,
+        "protein": 11,
+        "carbs": 9,
+        "fat": 5,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Cod (Baked)",
+        "type": "non-veg",
+        "calories": 105,
+        "protein": 23,
+        "carbs": 0,
+        "fat": 0.9,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Asparagus (Steamed)",
+        "type": "veg",
+        "calories": 20,
+        "protein": 2.2,
+        "carbs": 3.9,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Bell Pepper (Red)",
+        "type": "veg",
+        "calories": 31,
+        "protein": 1,
+        "carbs": 6,
+        "fat": 0.3,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Mushroom (Portobello, Grilled)",
+        "type": "veg",
+        "calories": 22,
+        "protein": 2.5,
+        "carbs": 4,
+        "fat": 0.2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Whole Wheat Bread",
+        "type": "veg",
+        "calories": 247,
+        "protein": 13,
+        "carbs": 41,
+        "fat": 3.4,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Peanut Butter",
+        "type": "veg",
+        "calories": 588,
+        "protein": 25,
+        "carbs": 20,
+        "fat": 50,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Olive Oil",
+        "type": "veg",
+        "calories": 884,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 100,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Cauliflower Rice",
+        "type": "veg",
+        "calories": 25,
+        "protein": 1.9,
+        "carbs": 5,
+        "fat": 0.3,
+        "serving_size": "1 cup"
+    },
+    {
+        "food_name": "Sardines (in oil)",
+        "type": "non-veg",
+        "calories": 208,
+        "protein": 25,
+        "carbs": 0,
+        "fat": 11,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Chia Seeds",
+        "type": "veg",
+        "calories": 486,
+        "protein": 17,
+        "carbs": 42,
+        "fat": 31,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Flax Seeds",
+        "type": "veg",
+        "calories": 534,
+        "protein": 18,
+        "carbs": 29,
+        "fat": 42,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Hemp Seeds",
+        "type": "veg",
+        "calories": 553,
+        "protein": 31,
+        "carbs": 8,
+        "fat": 49,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Pumpkin Seeds",
+        "type": "veg",
+        "calories": 559,
+        "protein": 30,
+        "carbs": 11,
+        "fat": 49,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Sirloin Steak (Lean)",
+        "type": "non-veg",
+        "calories": 183,
+        "protein": 28,
+        "carbs": 0,
+        "fat": 7,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Kale",
+        "type": "veg",
+        "calories": 49,
+        "protein": 4.3,
+        "carbs": 9,
+        "fat": 0.9,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Green Peas",
+        "type": "veg",
+        "calories": 81,
+        "protein": 5,
+        "carbs": 14,
+        "fat": 0.4,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Soy Milk",
+        "type": "veg",
+        "calories": 54,
+        "protein": 3.3,
+        "carbs": 6,
+        "fat": 1.8,
+        "serving_size": "100ml"
+    },
+    {
+        "food_name": "Almond Milk (Unsweetened)",
+        "type": "veg",
+        "calories": 17,
+        "protein": 0.6,
+        "carbs": 0.6,
+        "fat": 1.5,
+        "serving_size": "100ml"
+    },
+    {
+        "food_name": "Tomato",
+        "type": "veg",
+        "calories": 18,
+        "protein": 0.9,
+        "carbs": 3.9,
+        "fat": 0.2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Cucumber",
+        "type": "veg",
+        "calories": 15,
+        "protein": 0.7,
+        "carbs": 3.6,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Mackerel (Cooked)",
+        "type": "non-veg",
+        "calories": 262,
+        "protein": 18,
+        "carbs": 0,
+        "fat": 20,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Barley (Pearled, Cooked)",
+        "type": "veg",
+        "calories": 123,
+        "protein": 2.3,
+        "carbs": 28,
+        "fat": 0.4,
+        "serving_size": "1 cup"
+    },
+    {
+        "food_name": "Buckwheat (Cooked)",
+        "type": "veg",
+        "calories": 92,
+        "protein": 3.4,
+        "carbs": 20,
+        "fat": 0.6,
+        "serving_size": "1 cup"
+    },
+    {
+        "food_name": "Tempeh",
+        "type": "veg",
+        "calories": 192,
+        "protein": 20,
+        "carbs": 9,
+        "fat": 11,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Seitan",
+        "type": "veg",
+        "calories": 370,
+        "protein": 75,
+        "carbs": 14,
+        "fat": 1.9,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Bison (Ground)",
+        "type": "non-veg",
+        "calories": 143,
+        "protein": 28,
+        "carbs": 0,
+        "fat": 3,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Artichoke Hearts",
+        "type": "veg",
+        "calories": 47,
+        "protein": 3.3,
+        "carbs": 11,
+        "fat": 0.2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Brussels Sprouts",
+        "type": "veg",
+        "calories": 43,
+        "protein": 3.4,
+        "carbs": 9,
+        "fat": 0.3,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Kefir (Plain)",
+        "type": "veg",
+        "calories": 41,
+        "protein": 3.5,
+        "carbs": 4.8,
+        "fat": 1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Kimchi",
+        "type": "veg",
+        "calories": 15,
+        "protein": 1.1,
+        "carbs": 2.4,
+        "fat": 0.5,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Sauerkraut",
+        "type": "veg",
+        "calories": 19,
+        "protein": 0.9,
+        "carbs": 4.3,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Zucchini",
+        "type": "veg",
+        "calories": 17,
+        "protein": 1.2,
+        "carbs": 3.1,
+        "fat": 0.3,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Eggplant",
+        "type": "veg",
+        "calories": 25,
+        "protein": 1,
+        "carbs": 6,
+        "fat": 0.2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Pork Tenderloin",
+        "type": "non-veg",
+        "calories": 143,
+        "protein": 26,
+        "carbs": 0,
+        "fat": 3.5,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Grapefruit",
+        "type": "veg",
+        "calories": 42,
+        "protein": 0.8,
+        "carbs": 11,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Kiwi",
+        "type": "veg",
+        "calories": 61,
+        "protein": 1.1,
+        "carbs": 15,
+        "fat": 0.5,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Orange",
+        "type": "veg",
+        "calories": 47,
+        "protein": 0.9,
+        "carbs": 12,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Wild Rice (Cooked)",
+        "type": "veg",
+        "calories": 101,
+        "protein": 4,
+        "carbs": 21,
+        "fat": 0.3,
+        "serving_size": "1 cup"
+    },
+    {
+        "food_name": "Pistachios",
+        "type": "veg",
+        "calories": 562,
+        "protein": 20,
+        "carbs": 28,
+        "fat": 45,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Cashews",
+        "type": "veg",
+        "calories": 553,
+        "protein": 18,
+        "carbs": 30,
+        "fat": 44,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Mussels (Steamed)",
+        "type": "non-veg",
+        "calories": 172,
+        "protein": 24,
+        "carbs": 7,
+        "fat": 4.5,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Clams (Steamed)",
+        "type": "non-veg",
+        "calories": 148,
+        "protein": 25,
+        "carbs": 5,
+        "fat": 2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Oysters (Raw)",
+        "type": "non-veg",
+        "calories": 81,
+        "protein": 9,
+        "carbs": 5,
+        "fat": 3,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Dates (Medjool)",
+        "type": "veg",
+        "calories": 277,
+        "protein": 1.8,
+        "carbs": 75,
+        "fat": 0.2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Figs (Dried)",
+        "type": "veg",
+        "calories": 249,
+        "protein": 3.3,
+        "carbs": 64,
+        "fat": 0.9,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Watercress",
+        "type": "veg",
+        "calories": 11,
+        "protein": 2.3,
+        "carbs": 1.3,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Arugula",
+        "type": "veg",
+        "calories": 25,
+        "protein": 2.6,
+        "carbs": 3.7,
+        "fat": 0.7,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Beef Liver",
+        "type": "non-veg",
+        "calories": 135,
+        "protein": 20,
+        "carbs": 3.9,
+        "fat": 3.6,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Bone Broth",
+        "type": "non-veg",
+        "calories": 31,
+        "protein": 5,
+        "carbs": 0.2,
+        "fat": 1.2,
+        "serving_size": "1 cup"
+    },
+    {
+        "food_name": "Collard Greens",
+        "type": "veg",
+        "calories": 32,
+        "protein": 3,
+        "carbs": 5,
+        "fat": 0.6,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Swiss Chard",
+        "type": "veg",
+        "calories": 19,
+        "protein": 1.8,
+        "carbs": 3.7,
+        "fat": 0.2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Cabbage",
+        "type": "veg",
+        "calories": 25,
+        "protein": 1.3,
+        "carbs": 6,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Radish",
+        "type": "veg",
+        "calories": 16,
+        "protein": 0.7,
+        "carbs": 3.4,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Onion",
+        "type": "veg",
+        "calories": 40,
+        "protein": 1.1,
+        "carbs": 9,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Garlic",
+        "type": "veg",
+        "calories": 149,
+        "protein": 6,
+        "carbs": 33,
+        "fat": 0.5,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Ginger",
+        "type": "veg",
+        "calories": 80,
+        "protein": 1.8,
+        "carbs": 18,
+        "fat": 0.8,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Turmeric",
+        "type": "veg",
+        "calories": 312,
+        "protein": 9,
+        "carbs": 67,
+        "fat": 3.3,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Lamb (Leg, Roasted)",
+        "type": "non-veg",
+        "calories": 201,
+        "protein": 28,
+        "carbs": 0,
+        "fat": 9,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Venison (Roasted)",
+        "type": "non-veg",
+        "calories": 158,
+        "protein": 30,
+        "carbs": 0,
+        "fat": 3.2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Duck (Roasted)",
+        "type": "non-veg",
+        "calories": 337,
+        "protein": 19,
+        "carbs": 0,
+        "fat": 28,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Cranberries",
+        "type": "veg",
+        "calories": 46,
+        "protein": 0.4,
+        "carbs": 12,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Raspberries",
+        "type": "veg",
+        "calories": 52,
+        "protein": 1.2,
+        "carbs": 12,
+        "fat": 0.7,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Blackberries",
+        "type": "veg",
+        "calories": 43,
+        "protein": 1.4,
+        "carbs": 10,
+        "fat": 0.5,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Cantaloupe",
+        "type": "veg",
+        "calories": 34,
+        "protein": 0.8,
+        "carbs": 8,
+        "fat": 0.2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Watermelon",
+        "type": "veg",
+        "calories": 30,
+        "protein": 0.6,
+        "carbs": 8,
+        "fat": 0.2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Pineapple",
+        "type": "veg",
+        "calories": 50,
+        "protein": 0.5,
+        "carbs": 13,
+        "fat": 0.1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Mango",
+        "type": "veg",
+        "calories": 60,
+        "protein": 0.8,
+        "carbs": 15,
+        "fat": 0.4,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Papaya",
+        "type": "veg",
+        "calories": 43,
+        "protein": 0.5,
+        "carbs": 11,
+        "fat": 0.3,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Guava",
+        "type": "veg",
+        "calories": 68,
+        "protein": 2.6,
+        "carbs": 14,
+        "fat": 1,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Coconut Water",
+        "type": "veg",
+        "calories": 19,
+        "protein": 0.7,
+        "carbs": 3.7,
+        "fat": 0.2,
+        "serving_size": "100ml"
+    },
+    {
+        "food_name": "Green Tea",
+        "type": "veg",
+        "calories": 1,
+        "protein": 0,
+        "carbs": 0.2,
+        "fat": 0,
+        "serving_size": "1 cup"
+    },
+    {
+        "food_name": "Dark Chocolate (70-85%)",
+        "type": "veg",
+        "calories": 598,
+        "protein": 7.8,
+        "carbs": 46,
+        "fat": 43,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Skyr (Plain)",
+        "type": "veg",
+        "calories": 63,
+        "protein": 11,
+        "carbs": 4,
+        "fat": 0.2,
+        "serving_size": "100g"
+    },
+    {
+        "food_name": "Tilapia (Baked)",
+        "type": "non-veg",
+        "calories": 128,
+        "protein": 26,
+        "carbs": 0,
+        "fat": 2.7,
+        "serving_size": "100g"
+    }
+]
